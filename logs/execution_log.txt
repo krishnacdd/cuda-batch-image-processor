@@ -1,0 +1,16 @@
+============================================================
+CUDA Batch Image Processor (NPP + Custom Sobel Kernel)
+Device       : NVIDIA GeForce RTX 4050 Laptop GPU (CC 8.9)
+Input Dir    : data/input (120 images)
+Output Dir   : output
+Filter Mode  : sobel
+Block Dim    : 16x16
+============================================================
+Processed Images   : 120
+Avg H2D Transfer   : 0.082 ms
+Avg GPU Compute    : 1.581 ms
+Avg D2H Transfer   : 0.039 ms
+Total GPU Time     : 204.228 ms
+Total Wall Time    : 1673.025 ms (71.726 images/sec)
+Metrics saved to   : logs/metrics.csv
+============================================================

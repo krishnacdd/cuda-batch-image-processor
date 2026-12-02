@@ -1,0 +1,9 @@
+# Compiled binaries and build artifacts
+bin/
+*.o
+*.out
+
+# Packaged submission archives and local handoff notes
+*.tar.gz
+*.zip
+antigravity_handoff_context.txt
